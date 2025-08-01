@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade Calculator </title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="./output.css" rel="stylesheet">
+</head>
+<body class="m-0 p-0">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+body {
+font-family: "Poppins", sans-serif;
+}
+.input-no-spinner::-webkit-outer-spin-button,
+.input-no-spinner::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+</style>
+<!-- npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch -->
+<br>
+<div class="conta w-[380px] block mx-auto rounded-[10px] h-auto p-6 shadow-lg bg-gradient-to-br from-[#fce4ec] via-[#f3e5f5] to-[#e8eaf6]">
+  <h1 class="text-center text-[20px] font-semibold text-gray-700 mb-4">Grade Calculator</h1>
+  <div class="space-y-3">
+    <input type="number" class="inp1 input-no-spinner border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-purple-400 w-full" placeholder="Math Number">
+    <input type="number" class="inp2 input-no-spinner border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-purple-400 w-full" placeholder="Physics Number">
+    <input type="number" class="inp3 input-no-spinner border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-purple-400 w-full" placeholder="Chemistry Number">
+    <input type="number" class="inp4 input-no-spinner border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-purple-400 w-full" placeholder="Biology Number">
+    <input type="number" class="inp5 input-no-spinner border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-purple-400 w-full" placeholder="Bangla Number">
+    <input type="number" class="inp6 input-no-spinner border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-purple-400 w-full" placeholder="English Number">
+  </div>
+  <button class="btn bg-purple-600 text-white mt-4 px-4 py-2 w-full rounded hover:bg-purple-700 transition-all duration-300 cursor-pointer hover:scale-105">
+    Calculate
+  </button>
+  <h1 class="res text-center text-[20px] font-semibold pt-[10px]"></h1>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+
+<script src="https://unpkg.com/scrollreveal"></script>
+    <script src="script.js"></script>
+</body>
+</html>
